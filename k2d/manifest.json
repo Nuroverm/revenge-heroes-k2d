@@ -1,0 +1,187 @@
+[
+  {
+    "id": "huo_zheng",
+    "label": "霍铮",
+    "labelEn": "huo_zheng",
+    "gender": "male",
+    "rigManifest": false,
+    "voiceId": "huo_zheng",
+    "zoom": 1.0,
+    "offsetY": 0,
+    "voiceZh": false,
+    "voiceEn": false,
+    "k2d": "./huo_zheng.k2d",
+    "k2dHash": "48fa28eb7893",
+    "outfits": [
+      {
+        "id": "huo_zheng",
+        "label": "战斗服",
+        "labelEn": "Battle",
+        "k2d": "./huo_zheng.k2d",
+        "k2dHash": "48fa28eb7893"
+      },
+      {
+        "id": "huo_zheng_daily",
+        "label": "日常服",
+        "labelEn": "Daily",
+        "k2d": "./huo_zheng_daily.k2d",
+        "k2dHash": "db2793bf002f"
+      },
+      {
+        "id": "huo_zheng_summer",
+        "label": "夏季校服",
+        "labelEn": "Summer",
+        "k2d": "./huo_zheng_summer.k2d",
+        "k2dHash": "ec74636734a9"
+      }
+    ]
+  },
+  {
+    "id": "lin_yao",
+    "label": "林曜",
+    "labelEn": "lin_yao",
+    "gender": "male",
+    "rigManifest": false,
+    "voiceId": "lin_yao",
+    "zoom": 1.0,
+    "offsetY": 0,
+    "voiceZh": false,
+    "voiceEn": false,
+    "k2d": "./lin_yao.k2d",
+    "k2dHash": "d7a7c445fc40",
+    "outfits": [
+      {
+        "id": "lin_yao",
+        "label": "战斗服",
+        "labelEn": "Battle",
+        "k2d": "./lin_yao.k2d",
+        "k2dHash": "d7a7c445fc40"
+      },
+      {
+        "id": "lin_yao_daily",
+        "label": "日常服",
+        "labelEn": "Daily",
+        "k2d": "./lin_yao_daily.k2d",
+        "k2dHash": "cb298dbc2a7a"
+      },
+      {
+        "id": "lin_yao_summer",
+        "label": "夏季校服",
+        "labelEn": "Summer",
+        "k2d": "./lin_yao_summer.k2d",
+        "k2dHash": "9e40da1c504a"
+      }
+    ]
+  },
+  {
+    "id": "zhou_huaian",
+    "label": "周淮安",
+    "labelEn": "zhou_huaian",
+    "gender": "male",
+    "rigManifest": false,
+    "voiceId": "zhou_huaian",
+    "zoom": 1.0,
+    "offsetY": 0,
+    "voiceZh": false,
+    "voiceEn": false,
+    "k2d": "./zhou_huaian.k2d",
+    "k2dHash": "597ca3511d68",
+    "outfits": [
+      {
+        "id": "zhou_huaian",
+        "label": "战斗服",
+        "labelEn": "Battle",
+        "k2d": "./zhou_huaian.k2d",
+        "k2dHash": "597ca3511d68"
+      },
+      {
+        "id": "zhou_huaian_daily",
+        "label": "日常服",
+        "labelEn": "Daily",
+        "k2d": "./zhou_huaian_daily.k2d",
+        "k2dHash": "0b28d94c880d"
+      },
+      {
+        "id": "zhou_huaian_summer",
+        "label": "夏季校服",
+        "labelEn": "Summer",
+        "k2d": "./zhou_huaian_summer.k2d",
+        "k2dHash": "126ee6a74c5e"
+      }
+    ]
+  },
+  {
+    "id": "bai_mian",
+    "label": "白眠",
+    "labelEn": "bai_mian",
+    "gender": "male",
+    "rigManifest": false,
+    "voiceId": "bai_mian",
+    "zoom": 1.0,
+    "offsetY": 0,
+    "voiceZh": false,
+    "voiceEn": false,
+    "k2d": "./bai_mian.k2d",
+    "k2dHash": "461484dbe24a",
+    "outfits": [
+      {
+        "id": "bai_mian",
+        "label": "战斗服",
+        "labelEn": "Battle",
+        "k2d": "./bai_mian.k2d",
+        "k2dHash": "461484dbe24a"
+      },
+      {
+        "id": "bai_mian_daily",
+        "label": "日常服",
+        "labelEn": "Daily",
+        "k2d": "./bai_mian_daily.k2d",
+        "k2dHash": "8f563f13f7b1"
+      },
+      {
+        "id": "bai_mian_summer",
+        "label": "夏季校服",
+        "labelEn": "Summer",
+        "k2d": "./bai_mian_summer.k2d",
+        "k2dHash": "176fa24ba51a"
+      }
+    ]
+  },
+  {
+    "id": "ye_xiaochi",
+    "label": "叶小驰",
+    "labelEn": "ye_xiaochi",
+    "gender": "male",
+    "rigManifest": false,
+    "voiceId": "ye_xiaochi",
+    "zoom": 1.0,
+    "offsetY": 0,
+    "voiceZh": false,
+    "voiceEn": false,
+    "k2d": "./ye_xiaochi.k2d",
+    "k2dHash": "8ef74b2735d2",
+    "outfits": [
+      {
+        "id": "ye_xiaochi",
+        "label": "战斗服",
+        "labelEn": "Battle",
+        "k2d": "./ye_xiaochi.k2d",
+        "k2dHash": "8ef74b2735d2"
+      },
+      {
+        "id": "ye_xiaochi_daily",
+        "label": "日常服",
+        "labelEn": "Daily",
+        "k2d": "./ye_xiaochi_daily.k2d",
+        "k2dHash": "6ace1c96d41b"
+      },
+      {
+        "id": "ye_xiaochi_summer",
+        "label": "夏季校服",
+        "labelEn": "Summer",
+        "k2d": "./ye_xiaochi_summer.k2d",
+        "k2dHash": "9c684e46f0b7"
+      }
+    ]
+  }
+]
